@@ -1,0 +1,12 @@
+
+@Sanity @Regression
+[1mScenario:[22m                                [90m# src/test/resources/AllFeature/test.feature:5[39m
+  [32m✔[39m [32m[1mWhen [22muser is on google home page[39m     [90m# com.StepDefinationLayer2.StepDefination1.user_is_on_google_home_page()[39m
+  [32m✔[39m [32m[1mThen [22muser validate google title page[39m [90m# com.StepDefinationLayer2.StepDefination1.user_validate_google_title_page()[39m
+  [32m✔[39m [32m[1mAnd [22muser validate google url[39m         [90m# com.StepDefinationLayer2.StepDefination1.user_validate_google_url()[39m
+
+@Regression @Sanity
+[1mScenario:[22m                                  [90m# src/test/resources/AllFeature/test.feature:12[39m
+  [32m✔[39m [32m[1mWhen [22muser is on facebook home page[39m     [90m# com.StepDefinationLayer2.StepDefination1.user_is_on_facebook_home_page()[39m
+  [32m✔[39m [32m[1mThen [22muser validate facebook title page[39m [90m# com.StepDefinationLayer2.StepDefination1.user_validate_facebook_title_page()[39m
+  [32m✔[39m [32m[1mAnd [22muser validate facebook url[39m         [90m# com.StepDefinationLayer2.StepDefination1.user_validate_facebook_url()[39m

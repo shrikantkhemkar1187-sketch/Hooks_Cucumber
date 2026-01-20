@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.413" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-01-20T11:15:19.741398100Z">
+<testcase classname="" name="" time="0.051">
+<system-out><![CDATA[
+When user is on google home page............................................passed
+Then user validate google title page........................................passed
+And user validate google url................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="" time="0.033">
+<system-out><![CDATA[
+When user is on facebook home page..........................................passed
+Then user validate facebook title page......................................passed
+And user validate facebook url..............................................passed
+]]></system-out>
+</testcase>
+</testsuite>
