@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.422" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-01-21T08:50:59.260925900Z">
+<testcase classname="" name="" time="0.035">
+<system-out><![CDATA[
+Given user open testing browser.............................................passed
+When user enter correct username............................................passed
+And user enter correct password.............................................passed
+Then user click on login button and user is on home page....................passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="" time="0.007">
+<system-out><![CDATA[
+Given user open testing browser.............................................passed
+When user enter wrong username..............................................passed
+And user enter wrong password...............................................passed
+Then user click on login button and user get error for username and password.passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="" time="0.008">
+<system-out><![CDATA[
+Given user open testing browser.............................................passed
+When user enter wrong username..............................................passed
+And user enter correct password.............................................passed
+Then user click on login button and user get error for username.............passed
+]]></system-out>
+</testcase>
+<testcase classname="" name="" time="0.006">
+<system-out><![CDATA[
+Given user open testing browser.............................................passed
+When user enter correct username............................................passed
+And user enter wrong password...............................................passed
+Then user click on login button and user get error for password.............passed
+]]></system-out>
+</testcase>
+</testsuite>

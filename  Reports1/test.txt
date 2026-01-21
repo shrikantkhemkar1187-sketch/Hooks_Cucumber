@@ -1,0 +1,28 @@
+
+@Sanity1
+[1mScenario:[22m                                                    [90m# src/test/resources/AllFeature1/test1.feature:8[39m
+  [32m✔[39m [32m[1mGiven [22muser open testing browser[39m                          [90m# com.StepDefinationLayer3.StepDefination2.user_open_testing_browser()[39m
+  [32m✔[39m [32m[1mWhen [22muser enter correct username[39m                         [90m# com.StepDefinationLayer3.StepDefination2.user_enter_correct_username()[39m
+  [32m✔[39m [32m[1mAnd [22muser enter correct password[39m                          [90m# com.StepDefinationLayer3.StepDefination2.user_enter_correct_password()[39m
+  [32m✔[39m [32m[1mThen [22muser click on login button and user is on home page[39m [90m# com.StepDefinationLayer3.StepDefination2.user_click_on_login_button_and_user_is_on_home_page()[39m
+
+@Sanity2
+[1mScenario:[22m                                                                        [90m# src/test/resources/AllFeature1/test1.feature:15[39m
+  [32m✔[39m [32m[1mGiven [22muser open testing browser[39m                                              [90m# com.StepDefinationLayer3.StepDefination2.user_open_testing_browser()[39m
+  [32m✔[39m [32m[1mWhen [22muser enter wrong username[39m                                               [90m# com.StepDefinationLayer3.StepDefination2.user_enter_wrong_username()[39m
+  [32m✔[39m [32m[1mAnd [22muser enter wrong password[39m                                                [90m# com.StepDefinationLayer3.StepDefination2.user_enter_wrong_password()[39m
+  [32m✔[39m [32m[1mThen [22muser click on login button and user get error for username and password[39m [90m# com.StepDefinationLayer3.StepDefination2.user_click_on_login_button_and_user_get_error_for_username_and_password()[39m
+
+@Sanity3
+[1mScenario:[22m                                                           [90m# src/test/resources/AllFeature1/test1.feature:22[39m
+  [32m✔[39m [32m[1mGiven [22muser open testing browser[39m                                 [90m# com.StepDefinationLayer3.StepDefination2.user_open_testing_browser()[39m
+  [32m✔[39m [32m[1mWhen [22muser enter wrong username[39m                                  [90m# com.StepDefinationLayer3.StepDefination2.user_enter_wrong_username()[39m
+  [32m✔[39m [32m[1mAnd [22muser enter correct password[39m                                 [90m# com.StepDefinationLayer3.StepDefination2.user_enter_correct_password()[39m
+  [32m✔[39m [32m[1mThen [22muser click on login button and user get error for username[39m [90m# com.StepDefinationLayer3.StepDefination2.user_click_on_login_button_and_user_get_error_for_username()[39m
+
+@Sanity4
+[1mScenario:[22m                                                           [90m# src/test/resources/AllFeature1/test1.feature:29[39m
+  [32m✔[39m [32m[1mGiven [22muser open testing browser[39m                                 [90m# com.StepDefinationLayer3.StepDefination2.user_open_testing_browser()[39m
+  [32m✔[39m [32m[1mWhen [22muser enter correct username[39m                                [90m# com.StepDefinationLayer3.StepDefination2.user_enter_correct_username()[39m
+  [32m✔[39m [32m[1mAnd [22muser enter wrong password[39m                                   [90m# com.StepDefinationLayer3.StepDefination2.user_enter_wrong_password()[39m
+  [32m✔[39m [32m[1mThen [22muser click on login button and user get error for password[39m [90m# com.StepDefinationLayer3.StepDefination2.user_click_on_login_button_and_user_get_error_for_password()[39m
